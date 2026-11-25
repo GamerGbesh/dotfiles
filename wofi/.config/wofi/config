@@ -3,3 +3,4 @@ height=50%
 location=center
 prompt=Search
 allow_markup=true
+insensitive=true
