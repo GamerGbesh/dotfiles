@@ -90,4 +90,3 @@ hl.layer_rule({
 })
 
 hl.workspace_rule({ workspace = "1", layout = "master" })
-hl.workspace_rule({ workspace = "3", layout = "scrolling" })
