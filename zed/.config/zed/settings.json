@@ -8,13 +8,14 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "outline_panel": {
-    "dock": "left"
+    "button": true,
+    "dock": "right"
   },
   "collaboration_panel": {
     "dock": "left"
   },
   "git_panel": {
-    "dock": "left"
+    "dock": "right"
   },
   "diff_view_style": "split",
   "disable_ai": false,

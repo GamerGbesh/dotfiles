@@ -1,5 +1,6 @@
 [Added Associations]
 application/x-msdownload=wine-2.desktop;
+x-scheme-handler/web+msteams=teams-for-linux.desktop;
 
 [Default Applications]
 application/x-msdownload=wine-2.desktop;
@@ -27,19 +28,11 @@ x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/antigravity=antigravity.desktop
 x-scheme-handler/everest=/home/gbesh/.local/share/applications/Olympus.desktop
 x-scheme-handler/codex=chatgpt.desktop
-# Word documents
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=ai.storyteller.wordcraft.desktop
-
-# PowerPoint presentations
 application/vnd.ms-powerpoint=ai.storyteller.deckcraft.desktop
 application/vnd.openxmlformats-officedocument.presentationml.presentation=ai.storyteller.deckcraft.desktop
-
-# Excel spreadsheets
 application/vnd.ms-excel=ai.storyteller.gridcraft.desktop
 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=ai.storyteller.gridcraft.desktop
-
-# CSV files
 text/csv=ai.storyteller.gridcraft.desktop
-
-# PDF files
 application/pdf=ai.storyteller.pdfcraft.desktop
+x-scheme-handler/web+msteams=teams-for-linux.desktop
