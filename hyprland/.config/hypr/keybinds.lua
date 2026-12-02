@@ -4,8 +4,7 @@ local mainBrowser = "firefox"
 local mainMod = "SUPER"
 local home = os.getenv("HOME")
 local wofiLaunch = home .. "/.config/wofi/launch.sh"
-local busy = home .. "/.config/hypr/scripts/launch-busy.sh "
-local menu = wofiLaunch .. " drun " .. home .. "/.config/hypr/scripts/drun-busy.sh"
+local menu = wofiLaunch .. " drun wofi --show drun"
 
 -- Vim directional binding
 local left = "h"
@@ -21,18 +20,18 @@ local down = "j"
 
 -- Core actions
 hl.bind("ALT + F4", hl.dsp.window.close())
-hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(busy .. terminal))
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(busy .. fileManager))
+hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(menu))
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(busy .. mainBrowser))
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(mainBrowser))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("quickshell --path " .. home .. "/.config/hypr/qml/clipboard"))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(busy .. home .. "/.config/hypr/qml/timetable/timetable edit"))
-hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(busy .. "TaskManagerOG-1.1.1-x86_64.AppImage"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(home .. "/.config/hypr/qml/timetable/timetable edit"))
+hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(home .. "/Applications/TaskManagerOG-1.1.1-x86_64.AppImage"))
 hl.bind(mainMod .. " + PERIOD", hl.dsp.exec_cmd(wofiLaunch .. " emoji wofi-emoji"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("swaync-client -t"))
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(busy .. "waypaper"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("waypaper"))
 hl.bind("CTRL + SHIFT + B", hl.dsp.exec_cmd("pkill -SIGUSR1 waybar"))
 -- Scripts
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(home .. "/.config/swaync/scripts/acapture.sh"))
@@ -50,7 +49,7 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + I", hl.dsp.window.pin())
 -- Power / Calculator
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd("wlogout -b 4"), { locked = true, repeating = true })
-hl.bind("XF86Calculator", hl.dsp.exec_cmd(busy .. "gnome-calculator"), { locked = true, repeating = true })
+hl.bind("XF86Calculator", hl.dsp.exec_cmd("gnome-calculator"), { locked = true, repeating = true })
 
 -- Workspace switching: hl.dsp.focus({ workspace = id })
 -- Relative switching: "e+1" / "e-1"
@@ -152,7 +151,7 @@ hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("exec swayosd-client --playerctl play-p
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("swayosd-client --playerctl previous"), { locked = true })
 
 -- Games
-hl.bind("XF86Launch2", hl.dsp.exec_cmd(busy .. "heroic"))
+hl.bind("XF86Launch2", hl.dsp.exec_cmd("heroic"))
 
 -- 4-finger horizontal swipe → switch workspace
 hl.gesture({ fingers = 4, direction = "horizontal", action = "workspace" })
