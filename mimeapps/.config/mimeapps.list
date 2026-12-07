@@ -34,5 +34,5 @@ application/vnd.openxmlformats-officedocument.presentationml.presentation=ai.sto
 application/vnd.ms-excel=ai.storyteller.gridcraft.desktop
 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=ai.storyteller.gridcraft.desktop
 text/csv=ai.storyteller.gridcraft.desktop
-application/pdf=ai.storyteller.pdfcraft.desktop
+application/pdf=firefox.desktop
 x-scheme-handler/web+msteams=teams-for-linux.desktop
