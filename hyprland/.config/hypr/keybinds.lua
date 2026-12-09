@@ -140,7 +140,7 @@ hl.bind(
 )
 hl.bind(
 	"XF86MonBrightnessDown",
-	hl.dsp.exec_cmd("swayosd-client --brightness lower"),
+	hl.dsp.exec_cmd("swayosd-client --brightness lower --min-brightness 1"),
 	{ locked = true, repeating = true }
 )
 
