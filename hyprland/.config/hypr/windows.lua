@@ -90,3 +90,42 @@ hl.layer_rule({
 })
 
 hl.workspace_rule({ workspace = "1", layout = "master" })
+
+-- Zoom (XWayland): its toolbars, toasts and menus are all separate windows.
+-- Float everything, then tile only the two real windows (later rules win).
+local zoom = "^([Zz]oom.*|cpthost)$"
+
+hl.window_rule({
+	match = { class = zoom },
+	float = true,
+	no_anim = true,
+	no_blur = true,
+	no_shadow = true,
+	border_size = 0,
+	rounding = 0,
+	opacity = "1.0 override 1.0 override",
+})
+
+hl.window_rule({
+	match = { class = zoom, initial_title = "^(Meeting|Zoom Meeting|Zoom Workplace.*)$" },
+	float = false,
+})
+
+-- Notification toasts and mini video: don't steal focus when they appear
+hl.window_rule({
+	match = { class = zoom, title = "^(zoom|zoom_linux_float_.*|share_toolbar_notifywnd)$" },
+	no_initial_focus = true,
+})
+
+-- Screen-share controls: follow you to every workspace so "Stop Share" stays reachable
+hl.window_rule({
+	match = { class = zoom, title = "^as_toolbar$" },
+	float = true,
+	pin = true,
+})
+
+-- Frame drawn around the shared screen: must not swallow clicks
+hl.window_rule({
+	match = { class = zoom, title = "^cpt_frame_window$" },
+	no_focus = true,
+})
