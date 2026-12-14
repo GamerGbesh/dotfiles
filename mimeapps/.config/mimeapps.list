@@ -1,6 +1,7 @@
 [Added Associations]
 application/x-msdownload=wine-2.desktop;
 x-scheme-handler/web+msteams=teams-for-linux.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop;
 
 [Default Applications]
 application/x-msdownload=wine-2.desktop;
