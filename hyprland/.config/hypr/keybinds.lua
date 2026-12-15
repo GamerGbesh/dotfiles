@@ -37,6 +37,7 @@ hl.bind("CTRL + SHIFT + B", hl.dsp.exec_cmd("pkill -SIGUSR1 waybar"))
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd(home .. "/.config/swaync/scripts/acapture.sh"))
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(home .. "/.config/swaync/scripts/dnd-notify.sh"))
 hl.bind(mainMod .. " + CTRL + SHIFT + W", hl.dsp.exec_cmd(home .. "/.config/hypr/scripts/toggle_wifi.sh"))
+hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd(home .. "/.config/hypr/scripts/toggle_mirror.sh"))
 -- Screenshots
 hl.bind("print", hl.dsp.exec_cmd("hyprshot -m region -o ~/Pictures/Screenshots"))
 hl.bind("CTRL + print", hl.dsp.exec_cmd("hyprshot -m output -o ~/Pictures/Screenshots"))
