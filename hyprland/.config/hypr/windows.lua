@@ -129,3 +129,9 @@ hl.window_rule({
 	match = { class = zoom, title = "^cpt_frame_window$" },
 	no_focus = true,
 })
+
+hl.window_rule({
+	match = { class = "scrcpy" },
+	float = true,
+	move = { "1450", "50" },
+})
