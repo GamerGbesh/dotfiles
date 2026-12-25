@@ -1,6 +1,7 @@
 hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar")
-	hl.exec_cmd("swaync")
+	-- Keep swaync on the Intel GPU: rendering popups on NVIDIA makes it stall when one arrives
+	hl.exec_cmd("env VK_DRIVER_FILES=/usr/share/vulkan/icd.d/intel_icd.json __EGL_VENDOR_LIBRARY_FILENAMES=/usr/share/glvnd/egl_vendor.d/50_mesa.json swaync")
 	hl.exec_cmd("notify-usb")
 	hl.exec_cmd("swayosd-server")
 	hl.exec_cmd("hypridle")
