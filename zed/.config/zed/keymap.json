@@ -26,18 +26,6 @@
     },
   },
   {
-    "context": "!AcpThread > Editor && mode == full",
-    "unbind": {
-      "ctrl-enter": "assistant::InlineAssist",
-    },
-  },
-  {
-    "context": "Terminal",
-    "unbind": {
-      "ctrl-enter": "assistant::InlineAssist",
-    },
-  },
-  {
     "context": "AcpThread > Editor",
     "unbind": {
       "ctrl-shift-enter": "agent::SendImmediately",
