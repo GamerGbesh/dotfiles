@@ -26,8 +26,8 @@
   },
   "network": {
     "interval": 2,
-    "format-wifi": "<span size='13000' foreground='#f5e0dc'>  </span>⇣{bandwidthDownBytes:>8} ⇡{bandwidthUpBytes:>8}",
-    "format-ethernet": "<span size='13000' foreground='#f5e0dc'>󰌘 </span>⇣{bandwidthDownBytes:>8} ⇡{bandwidthUpBytes:>8}",
+    "format-wifi": "<span size='13000' foreground='#f5e0dc'>  </span>⇣{bandwidthDownBits:>8} ⇡{bandwidthUpBits:>8}",
+    "format-ethernet": "<span size='13000' foreground='#f5e0dc'>󰌘 </span>⇣{bandwidthDownBits:>8} ⇡{bandwidthUpBits:>8}",
     "format-linked": "<span size='13000' foreground='#f5e0dc'>󰤭  </span>{ifname}",
     "format-disconnected": "<span size='13000' foreground='#f5e0dc'>  </span>Disconnected",
     "tooltip-format-wifi": "Wi-Fi: {essid}\nSignal: {signalStrength}%",
