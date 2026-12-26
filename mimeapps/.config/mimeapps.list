@@ -2,6 +2,7 @@
 application/x-msdownload=wine-2.desktop;
 x-scheme-handler/web+msteams=teams-for-linux.desktop;
 application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop;
+application/vnd.openxmlformats-officedocument.presentationml.presentation=libreoffice-impress.desktop;
 
 [Default Applications]
 application/x-msdownload=wine-2.desktop;
