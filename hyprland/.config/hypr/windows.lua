@@ -133,5 +133,22 @@ hl.window_rule({
 hl.window_rule({
 	match = { class = "scrcpy" },
 	float = true,
-	move = { "1450", "50" },
+	move = { "1630", "50" },
+	size = { 282, 611 },
 })
+
+-- Teams compact meeting view: float it, small. It opens titled "Teams for Linux" and is
+-- renamed afterwards, and float rules only apply on open, so watch the title instead.
+-- Floats once per window, so it can still be tiled manually afterwards.
+local teams_floated = {}
+hl.on("window.title", function(w)
+	if not w or w.class ~= "teams-for-linux" or teams_floated[w.stable_id] then
+		return
+	end
+	if w.title:find("^Meeting compact view") then
+		teams_floated[w.stable_id] = true
+		local win = "address:" .. w.address
+		hl.dispatch(hl.dsp.window.float({ action = "enable", window = win }))
+		hl.dispatch(hl.dsp.window.resize({ x = 420, y = 300, window = win }))
+	end
+end)
